@@ -19,6 +19,7 @@ Builds:
     output: unsigned.apk
 
 AutoUpdateMode: Version
-UpdateCheckMode: Tags
+UpdateCheckMode: Tags ^android-v[0-9]+$
+UpdateCheckData: android/AndroidManifest.xml|versionCode="(\d+)"|.|versionName="(.+)"
 CurrentVersion: '19.0'
 CurrentVersionCode: 19
