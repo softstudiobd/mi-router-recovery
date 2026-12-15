@@ -62,6 +62,8 @@ catch buttons, click-only commands, log copy/save/share, Problem Report.
   minSdk 26. Plain Java, no Gradle: `cd android && ./build.sh`
   (JDK 17+ and Android SDK build-tools 34 required).
 
+![Android app](fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg)
+
 Full Android details: [README_ANDROID.md](README_ANDROID.md)
 
 ## Safety (read this)
