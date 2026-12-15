@@ -1,0 +1,7 @@
+Unofficial TTL serial recovery helper for Xiaomi Mi Router models.
+
+Connect a USB TTL adapter, watch the live boot terminal, catch the U-Boot menu, and use click-only recovery commands with model-aware safety checks. The app auto-detects the router model from the boot log when possible and blocks flash writes for unknown models or oversize files.
+
+Only the Mi Router 3 (R3) is hardware-proven. Other models use researched profiles and are not hardware-tested. Flashing the wrong model or file can brick a router. Use 3.3V TTL logic unless your model requires 1.8V, connect TX to RX, RX to TX and GND to GND, and never connect VCC.
+
+This app does not serve TFTP files. Pair it with the PC companion app for Menu 1/2 transfers.

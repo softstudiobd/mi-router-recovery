@@ -1,0 +1,24 @@
+Categories:
+  - Connectivity
+  - System
+License: GPL-3.0-only
+AuthorName: Soft Studio BD
+SourceCode: https://github.com/softstudiobd/mi-router-recovery
+IssueTracker: https://github.com/softstudiobd/mi-router-recovery/issues
+
+RepoType: git
+Repo: https://github.com/softstudiobd/mi-router-recovery
+
+Builds:
+  - versionName: '19.0'
+    versionCode: 19
+    commit: android-v19
+    subdir: android
+    build:
+      - UNSIGNED=1 OUT=unsigned.apk ./build.sh
+    output: unsigned.apk
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '19.0'
+CurrentVersionCode: 19

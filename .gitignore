@@ -1,0 +1,11 @@
+*.apk
+*.exe
+*.bin
+*.trx
+*.img
+*.ubi
+__pycache__/
+*.keystore
+*.jks
+*.log
+logs/
