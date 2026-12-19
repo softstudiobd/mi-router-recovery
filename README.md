@@ -35,7 +35,10 @@ left, live log/terminal right).
 - Click-only commands filtered by model, manual command box with
   dangerous-command warnings, log Copy/Save, one-click Problem Report.
 - English UI. Source is a single Python file (`pc/MiRouterUniversal.py`,
-  needs `pyserial`); the ready Windows `.exe` is a Release asset, not in git.
+  needs `pyserial`). No ready Windows `.exe` is attached to the
+  `android-v19` release yet (the release currently has no binary assets),
+  so run it from source for now: `pip install -r pc/requirements.txt`
+  then `python pc/MiRouterUniversal.py`.
 
 Full PC details: [README_PC.md](README_PC.md)
 
