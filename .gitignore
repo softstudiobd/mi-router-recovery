@@ -9,3 +9,13 @@ __pycache__/
 *.jks
 *.log
 logs/
+
+# secrets / local config - never commit
+google-services.json
+.env
+.env.*
+local.properties
+*.pem
+*.key
+*.p12
+*.aab
